@@ -19,7 +19,7 @@ module Mole
       end
 
       if args[:port]
-        raise TypeError, "Optional argument :host is requested to be Fixnum." unless args[:port].is_a?(Fixnum)
+        raise TypeError, "Optional argument :port is requested to be Integer." unless args[:port].is_a?(Integer)
         port = args[:port]
       else
         port = 3890
