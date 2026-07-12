@@ -26,7 +26,7 @@ module Mole
       end
 
       if args[:log]
-        @logger = Logger.ne(args[:log])
+        @logger = Logger.new(args[:log])
       else
         @logger = Logger.new($stdout)
       end
