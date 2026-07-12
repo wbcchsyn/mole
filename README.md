@@ -4,11 +4,11 @@ Mole is a schemaless Mock LDAP server implemented Ruby.
 
 ## Requirements
 
-* Ruby 2.0
+* Ruby 3.0 or later
 
 ## Test
 
-* Ruby 2.0.0p353 Mac OSX
+* Ruby 3.4.1 Linux
 
 ## Usage
 
